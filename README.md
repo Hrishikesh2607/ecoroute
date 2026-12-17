@@ -74,7 +74,7 @@ The system also includes ESG-style CO2 reporting and "what-if" scenario analysis
 
 ```bash
 git clone https://github.com/Hrishikesh2607/ecoroute.git
-cd EcoRoute-Optimizer-Multi-Objective-Intelligent-Logistics-Engine
+cd ecoroute
 docker-compose up --build
 ```
 
